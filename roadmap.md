@@ -35,6 +35,9 @@ Since you’re new:
    - Networking with Retrofit  
    - Local database with Room  
    - Using coroutines with both
+   - Use Flow to observe database changes (Room) or network updates
+   - Combine multiple flows, transform, filter, debounce
+   - Integrates seamlessly with coroutines and Jetpack Compose
 
 6. **Flow + StateFlow**  
    - Reactive streams with Flow  
